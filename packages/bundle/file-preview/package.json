@@ -1,0 +1,14 @@
+{
+  "name": "dsh-office-file-preview-bundle",
+  "version": "0.1.0",
+  "description": "Installable DSH bundle for the dsh-office file preview plugin",
+  "type": "module",
+  "main": "index.js",
+  "files": ["index.js", "cordis.patch.yml"],
+  "dsh": { "bundle": { "patch": "./cordis.patch.yml" } },
+  "dependencies": {
+    "@deepseek-ai/dsh-file-preview": "^0.1.1-rc.2",
+    "@deepseek-ai/dsh-client-file-preview": "^0.1.1-rc.2",
+    "@deepseek-ai/dsh-file-preview-host": "^0.1.1-rc.2"
+  }
+}

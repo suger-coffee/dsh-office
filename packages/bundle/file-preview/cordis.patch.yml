@@ -1,0 +1,5 @@
+- insert:
+    - id: dsh-office-file-preview
+      name: '@deepseek-ai/dsh-file-preview-host'
+    - id: dsh-office-file-preview-client
+      name: '@deepseek-ai/dsh-client-file-preview'

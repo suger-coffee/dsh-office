@@ -27,7 +27,7 @@
 
 当前 `dsh-office` 只有 Git 元数据，没有现成应用代码，因此后续实现需要先确定承载 DeepSeek-harness Web Client 的入口和构建方式。
 
-> 实现状态说明：后续实现已落在 `D:/Work/deepseek-harness` 的 `codex/file-preview` 分支。本文前面的章节保留为需求与架构依据，下面的结论以当前代码为准。
+> 仓库边界说明：`D:/Work/deepseek-harness` 仅作为官方架构参考；本仓库只交付文件预览插件，不包含 harness 基线或宿主应用改动。
 
 ## 2. 结论摘要
 
